@@ -5,7 +5,7 @@ The code from our YouTube videos. Every project starts from zero, and every step
 | Project | What you build | Video |
 |---|---|---|
 | [Learn ESP32 from zero](learn-esp32-from-zero) | A plant that checks its own soil and waters itself | [Watch](https://youtu.be/v4l3HaD87Kg) |
-| [Learn robotics from zero](learn-robotics-from-zero) | A robot that sees a wall and picks the free way | Coming to the channel |
+| [Learn robotics from zero](learn-robotics-from-zero) | A robot that sees a wall and picks the free way | [Our channel](https://www.youtube.com/@EdgeTechLab) |
 
 ## How to use the code
 
