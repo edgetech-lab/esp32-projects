@@ -1,1 +1,23 @@
-# esp32-projects
+# Edge Tech Lab: ESP32 projects
+
+The code from our YouTube videos. Every project starts from zero, and every step is its own small program.
+
+| Project | What you build | Video |
+|---|---|---|
+| [Learn ESP32 from zero](learn-esp32-from-zero) | A plant that checks its own soil and waters itself | [Watch](https://youtu.be/v4l3HaD87Kg) |
+| [Learn robotics from zero](learn-robotics-from-zero) | A robot that sees a wall and picks the free way | Coming to the channel |
+
+## How to use the code
+
+1. Press the green **Code** button at the top of this page, then **Download ZIP**. Unzip it.
+2. Install the [Arduino IDE](https://www.arduino.cc/en/software).
+3. Open **File > Preferences** and paste this into *Additional boards manager URLs*:
+   ```
+   https://espressif.github.io/arduino-esp32/package_esp32_index.json
+   ```
+4. Open **Tools > Board > Boards Manager**, search for `esp32`, and install **esp32 by Espressif Systems**.
+5. Open a program (the `.ino` file), choose **ESP32 Dev Module** and your port, and press Upload.
+
+All programs compile with version 4.0.0 of the ESP32 boards package.
+
+More from us: [YouTube](https://www.youtube.com/@EdgeTechLab) | [edgetechlab.in](https://edgetechlab.in)
