@@ -1,15 +1,16 @@
 # Learn robotics from zero
 
 A robot that drives, sees a wall, looks left and right, and picks the free way all by itself.
+[Watch the full video](https://youtu.be/RKS4ZbF-M2E)
 
-| Program | What it does |
-|---|---|
-| [1_move](1_move/1_move.ino) | Drives forward for one second |
-| [2_speed](2_speed/2_speed.ino) | Drives straight, then turns |
-| [3_eyes](3_eyes/3_eyes.ino) | Sees a wall and stops |
-| [4_neck](4_neck/4_neck.ino) | Turns the servo left, right and to the middle |
-| [5_brain](5_brain/5_brain.ino) | The whole robot: sees, looks, decides |
-| [6_phone](6_phone/6_phone.ino) | Drive it with your phone, or let it drive itself |
+| Program | What it does | Chapter |
+|---|---|---|
+| [1_move](1_move/1_move.ino) | Drives forward for one second | [4:49](https://youtu.be/RKS4ZbF-M2E?t=289) |
+| [2_speed](2_speed/2_speed.ino) | Drives straight, then turns | [6:18](https://youtu.be/RKS4ZbF-M2E?t=378) |
+| [3_eyes](3_eyes/3_eyes.ino) | Sees a wall and stops | [7:38](https://youtu.be/RKS4ZbF-M2E?t=458) |
+| [4_neck](4_neck/4_neck.ino) | Turns the servo left, right and to the middle | [9:37](https://youtu.be/RKS4ZbF-M2E?t=577) |
+| [5_brain](5_brain/5_brain.ino) | The whole robot: sees, looks, decides | [10:42](https://youtu.be/RKS4ZbF-M2E?t=642) |
+| [6_phone](6_phone/6_phone.ino) | Drive it with your phone, or let it drive itself | [12:08](https://youtu.be/RKS4ZbF-M2E?t=728) |
 
 ## Parts
 
