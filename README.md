@@ -6,7 +6,7 @@ The code from our YouTube videos. Every project starts from zero, and every step
 |---|---|---|
 | [Learn ESP32 from zero](learn-esp32-from-zero) | A plant that checks its own soil and waters itself | [Watch](https://youtu.be/v4l3HaD87Kg) |
 | [Learn robotics from zero](learn-robotics-from-zero) | A robot that sees a wall and picks the free way | [Watch](https://youtu.be/RKS4ZbF-M2E) |
-| [Learn PCB design from zero](learn-pcb-design-from-zero) | The same plant as a real circuit board (KiCad project and factory files) | coming soon |
+| [Learn PCB design from zero](learn-pcb-design-from-zero) | The same plant as a real circuit board (KiCad project and factory files) | [Watch](https://youtu.be/dK_TswUwYlY) |
 
 ## How to use the code
 

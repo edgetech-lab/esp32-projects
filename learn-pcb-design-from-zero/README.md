@@ -1,6 +1,19 @@
 # Learn PCB design from zero
 
 The plant that waters itself, as a real board instead of loose wires. 80 x 60 mm, 2 layers, only big parts with long legs.
+[Watch the full video](https://youtu.be/dK_TswUwYlY)
+
+| Step | In the video |
+|---|---|
+| What connects to what (the map) | [2:18](https://youtu.be/dK_TswUwYlY?t=138) |
+| How big is each part | [3:37](https://youtu.be/dK_TswUwYlY?t=217) |
+| Where each part sits | [4:34](https://youtu.be/dK_TswUwYlY?t=274) |
+| Drawing the copper lines | [5:40](https://youtu.be/dK_TswUwYlY?t=340) |
+| Two layers and vias | [6:40](https://youtu.be/dK_TswUwYlY?t=400) |
+| Ground | [7:23](https://youtu.be/dK_TswUwYlY?t=443) |
+| The rules check | [8:18](https://youtu.be/dK_TswUwYlY?t=498) |
+| Ordering the board | [9:07](https://youtu.be/dK_TswUwYlY?t=547) |
+| Soldering and first power on | [10:02](https://youtu.be/dK_TswUwYlY?t=602) |
 
 | File | What it is |
 |---|---|
