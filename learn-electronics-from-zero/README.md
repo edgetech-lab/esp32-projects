@@ -1,7 +1,7 @@
 # Learn electronics from zero
 
 A cookie jar that screams when somebody opens it. No code and no computer, only seven kinds of small parts on a breadboard.
-Video: [Edge Tech Lab on YouTube](https://www.youtube.com/@EdgeTechLab)
+Video: [If I Had to Learn Electronics From Zero in 2027, I'd Build This](https://youtu.be/LsPYtZlOAac)
 
 ![The finished wiring on the breadboard](wiring.jpg)
 
