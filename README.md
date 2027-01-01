@@ -9,6 +9,7 @@ The code from our YouTube videos. Every project starts from zero, and every step
 | [Learn PCB design from zero](learn-pcb-design-from-zero) | The same plant as a real circuit board (KiCad project and factory files) | [Watch](https://youtu.be/dK_TswUwYlY) |
 | [Learn electronics from zero](learn-electronics-from-zero) | A cookie jar alarm without any code (parts list and wiring plan) | [Watch](https://youtu.be/LsPYtZlOAac) |
 | [Learn STM32 from zero](learn-stm32-from-zero) | A box that opens only for your secret knock (Black Pill, STM32CubeIDE) | Soon |
+| [Learn circuit repair from zero](learn-circuit-repair-from-zero) | One-page cheat sheet: every part on a board, how it dies and how to test it | Soon |
 
 ## How to use the ESP32 code
 
